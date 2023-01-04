@@ -1,6 +1,10 @@
 {
-  "input": "src",
+  "name": "Python web 服务和内网穿透",
+  "description": "一键分享网页，发送给任何你想要分享的人！只要对方有网络就可以。",
+  "version": "0.0.5",
   "main": "main",
+  "input": "src",
+  "output": "out",
   "schema": {
     "url": "https://cleword.cn/modelling/surfer/schema"
   },
@@ -8,8 +12,5 @@
     "name": "Surfer",
     "url": "https://cleword.cn/client/surfer/#/system"
   },
-  "version": "0.0.1",
-  "output": "out",
-  "name": "Internal_Network_Penetration",
-  "description": ""
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/ssSFFZwOCDNiXyrjoH1iv.webp.png"
 }
