@@ -37,7 +37,7 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - 为了保证你的案例操作能更加便捷、稳定，我选择的平台是👉<a href="https://natapp.cn/"><font color=191970>NATAPP*</font></a>。
+        - 为了保证你的案例操作能更加便捷、稳定，我选择的平台是👉<a href="https://natapp.cn/"><strong><font color=0000FF>NATAPP*</strong></font></a>。
         - 还有一个重要的原因，它是免费的！
   - 图片:
       地址: https://res.pandateacher.com/J96TUU1B1671618368814.png
