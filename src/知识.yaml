@@ -135,7 +135,7 @@ $schema: Dialog
             - |
              使用【Win】+【R】键打开终端，并输入以下指令，按回车键运行。
              ```python
-              pip install removebg
+              pip install streamlit -i https://pypi.tuna.tsinghua.edu.cn/simple
               ```
       - 图片:
           地址: https://res.pandateacher.com/COSW2TN61671677240492.png
