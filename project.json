@@ -1,7 +1,7 @@
 {
   "name": "Python web 服务和内网穿透",
   "description": "一键分享网页，发送给任何你想要分享的人！只要对方有网络就可以。",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "main": "main",
   "input": "src",
   "output": "out",
