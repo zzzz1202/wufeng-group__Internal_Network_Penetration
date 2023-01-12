@@ -67,13 +67,8 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-       - 我们先补充一下前置知识——什么是 Python web 服务？
+       - 在开始之前，我们先补充一下前置位知识——什么是 Python web 服务？
 
-
-  - 发言:
-       谁: 吴枫
-       说:
-       - 首先，咱们来了解下，什么是 web 服务？ 
 
   - 图片:
       地址: https://res.pandateacher.com/827WWWJM1672295247066.png
