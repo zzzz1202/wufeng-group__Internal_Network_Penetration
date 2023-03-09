@@ -111,10 +111,10 @@ $schema: Dialog
         说:
         - 如果模块安装时间久，你可以选择在代码后面加上小尾巴（镜像源）。
         - |
-          在终端输入以下指令，按回车键运行。
-          ```python
-          pip install streamlit -i https://pypi.tuna.tsinghua.edu.cn/simple
-          ```        
+         在终端输入以下指令，按回车键运行。
+         ```python
+         pip install streamlit -i https://pypi.tuna.tsinghua.edu.cn/simple
+         ```
         - 模块安装好后，我们再打开 VSCode ，将【Streamlit代码包】文件夹拖进工作区。
 
   - 图片: 
@@ -131,9 +131,16 @@ $schema: Dialog
   - 图片:
       地址: https://res.pandateacher.com/DM53QTZO1671679410115.png
   - 发言:
-        谁: 吴枫
-        说:
-        - 运行后，我们可以开始进行 natapp 的配置了。
+      谁: 吴枫
+      说:
+      - 如果你是第一次使用 Streamlit ，在运行后会采集你的邮箱。
+  - 图片:
+      地址: https://res.pandateacher.com/2B8I28T61678355006051.png
+  - 发言:
+      谁: 吴枫
+      说:
+      - 如果你不想要接收到官方的邮件，填写内容只需**符合邮箱格式**即可通过。
+      - 现在，我们就能开始配置 natapp 了。
 
   - 大纲:
       标题: 3. natapp隧道端口配置
@@ -178,8 +185,8 @@ $schema: Dialog
         - |
          命令窗口打开后，将以下代码粘贴上去。
          ```python
-          natapp -authtoken=
-          ```
+         natapp -authtoken=
+         ```
         - 先别运行，代码还差了很重要的部分——隧道的 authtoken 。
         - 找到之前配置好的免费隧道，复制 authtoken 粘贴到这段代码后面。
   - 图片:
