@@ -224,17 +224,20 @@ $schema: Dialog
   - 发言:
        谁: 吴枫
        说:
-        - |
+       - |
          命令窗口打开后，将以下代码粘贴上去。
          ```python
-          natapp -authtoken=
-          ```
-        - 先别运行，代码还差了很重要的部分——隧道的 authtoken 。
-        - 找到之前**配置好**的免费隧道，复制 authtoken 粘贴到这段代码后面。
+         natapp -authtoken=
+         ```
+  - 发言:
+       谁: 吴枫
+       说:
+       - 先别运行，代码还差了很重要的部分——隧道的 authtoken 。
+       - 找到之前**配置好**的免费隧道，复制 authtoken 粘贴到这段代码后面。
        名词解释:
        - 名词: authtoken
          解释: |
-          授权凭证      
+           授权凭证      
   - 图片:
         地址: https://res.pandateacher.com/NEFLA66J1671682424427.png
   - 发言:
